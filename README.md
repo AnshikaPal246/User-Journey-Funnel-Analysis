@@ -85,7 +85,7 @@ Built an interactive Power BI dashboard with:
 * Introduce cart incentives to reduce abandonment.
 ---
 ## 📈 Dashboard Preview
-(Add Dashboard Screenshot Here)
+![Screenshot](https://github.com/AnshikaPal246/User-Journey-Funnel-Analysis/blob/main/Dashboard.png.png)
 ---
 ## 🚀 Project Outcome
 
